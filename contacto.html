@@ -1,0 +1,221 @@
+<<<<<<< Updated upstream
+=======
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con ViceWave Studio para diseñar la marca, web o sistema de reservas de tu negocio costero.">
+
+    <!-- Google Fonts: Barlow Condensed (pesos 700 y 800) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS por CDN -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+    <!-- Hoja de estilos propia -->
+    <link rel="stylesheet" href="css/site.css">
+    <title>Contacto | ViceWave Studio</title>
+</head>
+
+<body>
+    <!-- ======================================================================
+         ENCABEZADO Y NAVEGACIÓN (Contacto activo con aria-current="page")
+         ====================================================================== -->
+    <header class="sitio-cabecera border-b sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 font-display text-2xl font-extrabold tracking-tight">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg tarjeta-portada-uno text-lg" aria-hidden="true">W</span>
+                <span>ViceWave <span class="block text-xs font-sans font-normal tracking-widest uppercase texto-secundario">Studio</span></span>
+            </a>
+
+            <!-- Navegación en escritorio -->
+            <nav aria-label="Navegación principal" class="hidden md:block">
+                <ul class="flex items-center gap-2">
+                    <li><a href="index.html" class="enlace-nav">Inicio</a></li>
+                    <li><a href="servicios.html" class="enlace-nav">Servicios</a></li>
+                    <li><a href="contacto.html" class="enlace-nav" aria-current="page">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Menú móvil nativo con teclado (<details> y <summary>) -->
+            <details class="md:hidden relative">
+                <summary class="boton-secundario px-4 py-2 text-sm list-none cursor-pointer">
+                    Menú
+                </summary>
+                <nav aria-label="Navegación móvil" class="tarjeta absolute right-0 mt-2 w-48 p-2 shadow-lg">
+                    <ul class="flex flex-col gap-1">
+                        <li><a href="index.html" class="enlace-nav w-full">Inicio</a></li>
+                        <li><a href="servicios.html" class="enlace-nav w-full">Servicios</a></li>
+                        <li><a href="contacto.html" class="enlace-nav w-full" aria-current="page">Contacto</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================================================================
+             1. CABECERA DE PÁGINA
+             ================================================================== -->
+        <section class="portada-inicio border-b py-12 md:py-16" style="border-color: var(--line);">
+            <div class="max-w-6xl mx-auto px-4">
+                <p class="icono-detalle text-xs font-bold tracking-widest uppercase mb-3">Contacto</p>
+                <h1 class="text-5xl md:text-6xl mb-4">
+                    Hablemos de <span class="titulo-destacado">tu proyecto</span>
+                </h1>
+                <p class="texto-secundario max-w-2xl text-lg">
+                    Cuéntanos qué tipo de negocio tienes y qué te gustaría que tus visitantes pudieran hacer en línea.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             2. DATOS DE CONTACTO + FORMULARIO #formulario (Apilados en móvil, lado a lado en escritorio)
+             ================================================================== -->
+        <section class="max-w-6xl mx-auto px-4 py-14 md:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Columna izquierda: Datos de contacto (sin tarjeta, con separadores inferiores) -->
+                <div class="lg:col-span-4 flex flex-col gap-6">
+                    <div>
+                        <h2 class="text-4xl mb-2">Datos de contacto</h2>
+                        <p class="texto-secundario text-sm">
+                            Datos ficticios para el ejercicio.
+                        </p>
+                    </div>
+
+                    <dl class="flex flex-col">
+                        <div class="py-4 border-b" style="border-color: var(--line);">
+                            <dt class="text-xs texto-secundario mb-1">Correo</dt>
+                            <dd class="font-bold">
+                                <a href="mailto:hola@vicewavestudio.example" class="hover:underline">
+                                    hola@vicewavestudio.example
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="py-4 border-b" style="border-color: var(--line);">
+                            <dt class="text-xs texto-secundario mb-1">Teléfono</dt>
+                            <dd class="font-bold">
+                                <a href="tel:+13055550188" class="hover:underline">
+                                    +1 (305) 555-0188
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="py-4 border-b" style="border-color: var(--line);">
+                            <dt class="text-xs texto-secundario mb-1">Ubicación</dt>
+                            <dd class="font-bold">Ocean Drive, Miami</dd>
+                        </div>
+
+                        <div class="py-4 border-b" style="border-color: var(--line);">
+                            <dt class="text-xs texto-secundario mb-1">Horario</dt>
+                            <dd class="font-bold">Lunes a viernes, 9:00 a. m. a 5:00 p. m.</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Columna derecha: Tarjeta del Formulario #formulario -->
+                <div id="formulario" class="lg:col-span-8 tarjeta p-6 md:p-10 scroll-mt-24">
+                    <h2 class="text-4xl mb-2">Cuéntanos sobre tu proyecto</h2>
+                    <p class="texto-secundario text-sm mb-8">
+                        Usa datos de ejemplo. Todos los campos son obligatorios. El botón comprueba el formulario en tu navegador.
+                    </p>
+
+                    <form action="javascript:void(0)" class="flex flex-col gap-6">
+                        
+                        <!-- Fila 1: Nombre y Correo electrónico lado a lado -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- 1. Nombre -->
+                            <div class="flex flex-col gap-1.5">
+                                <label for="nombre" class="font-bold text-sm">Nombre</label>
+                                <input 
+                                    type="text" 
+                                    id="nombre" 
+                                    name="nombre" 
+                                    autocomplete="name" 
+                                    placeholder=" " 
+                                    required 
+                                    class="campo-entrada"
+                                >
+                            </div>
+
+                            <!-- 2. Correo electrónico -->
+                            <div class="flex flex-col gap-1.5">
+                                <label for="correo" class="font-bold text-sm">Correo electrónico</label>
+                                <input 
+                                    type="email" 
+                                    id="correo" 
+                                    name="correo" 
+                                    autocomplete="email" 
+                                    aria-describedby="ayuda-correo" 
+                                    placeholder=" " 
+                                    required 
+                                    class="campo-entrada"
+                                >
+                                <small id="ayuda-correo" class="texto-secundario text-xs">
+                                    Ejemplo válido: persona@example.com
+                                </small>
+                            </div>
+                        </div>
+
+                        <!-- Fila 2: Tipo de negocio y Servicio de interés lado a lado -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- 3. Tipo de negocio -->
+                            <div class="flex flex-col gap-1.5">
+                                <label for="tipo-negocio" class="font-bold text-sm">Tipo de negocio</label>
+                                <select id="tipo-negocio" name="tipo_negocio" required class="campo-entrada">
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="restaurante">Restaurante o rooftop</option>
+                                    <option value="club-playa">Club de playa</option>
+                                    <option value="hotel">Hotel</option>
+                                    <option value="evento">Evento</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <!-- 4. Servicio de interés -->
+                            <div class="flex flex-col gap-1.5">
+                                <label for="servicio-interes" class="font-bold text-sm">Servicio de interés</label>
+                                <select id="servicio-interes" name="servicio_interes" required class="campo-entrada">
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="branding">Branding e identidad</option>
+                                    <option value="web">Experiencias web</option>
+                                    <option value="reservas">Sistemas de reservas</option>
+                                    <option value="campanas">Campañas y crecimiento</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Fila 3: Mensaje a ancho completo con ayuda inferior -->
+                        <div class="flex flex-col gap-1.5">
+                            <label for="mensaje" class="font-bold text-sm">Mensaje</label>
+                            <textarea 
+                                id="mensaje" 
+                                name="mensaje" 
+                                rows="4" 
+                                aria-describedby="ayuda-mensaje" 
+                                placeholder=" " 
+                                required 
+                                class="campo-entrada py-3"
+                            ></textarea>
+                            <small id="ayuda-mensaje" class="texto-secundario text-xs">
+                                Indica qué quieres mejorar y cuándo te gustaría empezar.
+                            </small>
+                        </div>
+
+                        <div class="pt-1">
+                            <button type="submit" class="boton-principal">
+                                Comprobar formulario <span aria-hidden="true">↗</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+>>>>>>> Stashed changes
