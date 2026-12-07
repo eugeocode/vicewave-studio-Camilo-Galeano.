@@ -1,0 +1,240 @@
+/* ==========================================================================
+   1. VARIABLES DEL SISTEMA VISUAL (Diurno por defecto y Oscuro por sistema)
+   ========================================================================== */
+:root {
+  --bg: #FBF3EC;
+  --surface: #FFFAF6;
+  --tint: #F2E6E9;
+  --text: #27192C;
+  --muted: #604D61;
+  --line: #DECBD4;
+  --control: #9B7C94;
+  --accent: #922055;
+  --mint: #165E59;
+  --action-bg: #922055;
+  --action-text: #FFF9F5;
+  --focus: #6D1769;
+  --invalid: #A32044;
+
+  /* Variables de apoyo para gradientes de portada y tarjetas */
+  --hero-gradient: linear-gradient(135deg, var(--bg) 0%, var(--tint) 100%);
+  --card-cover-1: linear-gradient(135deg, #922055 0%, #27192C 100%);
+  --card-cover-2: linear-gradient(135deg, #165E59 0%, #27192C 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #150F20;
+    --surface: #21172C;
+    --tint: #1C1427;
+    --text: #FFF2EA;
+    --muted: #D5C4D5;
+    --line: #45334D;
+    --control: #917C97;
+    --accent: #FFABD0;
+    --mint: #8AECE3;
+    --action-bg: #FFABD0;
+    --action-text: #311629;
+    --focus: #8AECE3;
+    --invalid: #FF9BA7;
+
+    --hero-gradient: linear-gradient(135deg, var(--bg) 0%, var(--tint) 100%);
+    --card-cover-1: linear-gradient(135deg, #6D1769 0%, #150F20 100%);
+    --card-cover-2: linear-gradient(135deg, #165E59 0%, #150F20 100%);
+  }
+}
+
+/* ==========================================================================
+   2. RESET BASE Y TIPOGRAFÍA
+   ========================================================================== */
+html {
+  font-size: 16px; /* Base obligatoria de 16px */
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Títulos con Barlow Condensed (700 y 800) */
+h1, h2, h3, h4, .font-display {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+h1 {
+  font-weight: 800;
+}
+
+/* Fragmento destacado en titulares usando Georgia en cursiva */
+.titulo-destacado {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   3. COMPONENTES Y SUPERFICIES SEMÁNTICAS
+   ========================================================================== */
+.sitio-cabecera,
+.sitio-pie {
+  background-color: var(--surface);
+  border-color: var(--line);
+}
+
+.seccion-alterna {
+  background-color: var(--tint);
+}
+
+.portada-inicio {
+  background: var(--hero-gradient);
+}
+
+/* Tarjetas con esquinas de ~16px */
+.tarjeta {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tarjeta-portada-uno {
+  background: var(--card-cover-1);
+  color: #FFF9F5; /* Contraste superior a 4.5:1 garantizado */
+}
+
+.tarjeta-portada-dos {
+  background: var(--card-cover-2);
+  color: #FFF9F5;
+}
+
+.texto-secundario {
+  color: var(--muted);
+}
+
+.texto-acento {
+  color: var(--accent);
+}
+
+.icono-detalle {
+  color: var(--mint);
+}
+
+/* ==========================================================================
+   4. ACCIONES, ENLACES Y ESTADOS INTERACTIVOS (hover, focus-visible, active)
+   ========================================================================== */
+/* Enlaces de navegación */
+.enlace-nav {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 8px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.enlace-nav:hover {
+  color: var(--accent);
+}
+
+.enlace-nav[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* Botón / Acción principal en forma de píldora y mínimo 44px de alto */
+.boton-principal {
+  background-color: var(--action-bg);
+  color: var(--action-text);
+  border: 2px solid transparent;
+  border-radius: 9999px;
+  min-height: 44px;
+  padding: 0.625rem 1.5rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.boton-principal:hover {
+  opacity: 0.9;
+}
+
+.boton-principal:active {
+  transform: scale(0.98);
+}
+
+/* Acción secundaria */
+.boton-secundario {
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--control);
+  border-radius: 9999px;
+  min-height: 44px;
+  padding: 0.625rem 1.5rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.boton-secundario:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.boton-secundario:active {
+  transform: scale(0.98);
+}
+
+/* Indicador de foco obligatorio y visible en ambos temas */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   5. FORMULARIOS Y VALIDACIÓN NATIVA
+   ========================================================================== */
+.campo-entrada {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1.5px solid var(--control);
+  border-radius: 10px;
+  min-height: 44px;
+  padding: 0.5rem 0.875rem;
+  width: 100%;
+  font-size: 1rem;
+}
+
+/* Marca visualmente el campo inválido cuando el usuario ya interactuó con él */
+.campo-entrada:user-invalid,
+.campo-entrada:invalid:not(:placeholder-shown) {
+  border-color: var(--invalid);
+  border-width: 2px;
+}

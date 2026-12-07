@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página principal de ViceWave Studio">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+
+    <link rel="stylesheet" href="css/site.css">
+    <title>Inicio | ViceWave Studio</title>
+</head>
+
+<body>
+    <header class="sitio-cabecera border-b px-4 py-3 text-red-500">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <p class="font-bold">Bienvenido a ViceWave Studio</p>
+            <nav>
+                <ul class="flex gap-4">
+                    <li><a href="index.html" class="enlace-nav" aria-current="page">Inicio</a></li>
+                    <li><a href="servicios.html" class="enlace-nav">Servicios</a></li>
+                    <li><a href="contacto.html" class="enlace-nav">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8 flex-col">
+        <section class="portada-inicio rounded-2xl p-6 md:p-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+            <p class="icono-detalle text-xs font-bold tracking-widest uppercase mb-3">
+                Diseño y tecnología para negocios costeros
+            </p>
+            <h1 class="text-5xl md:text-6xl mb-6">
+                Experiencias digitales
+                <span class="titulo-destacado block">con alma de costa</span>
+            </h1>
+            <p class="texto-secundario max-w-xl mb-8">
+                Diseñamos marcas, sitios web y recorridos de reserva para restaurantes, clubes de playa, hoteles y eventos.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="contacto.html#formulario" class="boton-principal">
+                    Hablemos de tu proyecto <span aria-hidden="true">↗</span>
+                </a>
+                <a href="#proyectos" class="boton-secundario">
+                    Ver proyectos <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </div>
+        <img src="imagen_hero.png" alt="Atardecer costero con palmeras y ciudad iluminada en tonos magenta" class="rounded-3xl w-full object-cover shadow-lg">
+    </div>
+</section>
+
+
+    </main>
+
+    <footer class="sitio-pie border-t px-4 py-6 mt-12">
+        <div class="max-w-6xl mx-auto">
+            <p class="texto-secundario">&copy; 2026 ViceWave Studio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
